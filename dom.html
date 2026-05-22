@@ -1,0 +1,96 @@
+<!DOCTYPE html>
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Document Object Model (DOM)</title>
+</head>
+<body style="background-color:lightpink;">
+    <h1>Sports Physical form</h1>
+    <fieldset>
+        <legend>Athlet Information</legend>
+        <ul>
+        <li><label for="name">Name:</label>
+        <input type="text" id="name" placeholder="Enter your name.." name="name"><br><br></li>
+
+        <li><label for="school">School/Team: </label>
+        <input type="text" id="school" placeholder="Enter your school or team" name="school"><br><br></li>
+        <li><label for="sport">Sport: </label>
+        <input type="text" id="sport" placeholder="Enter Sports" name="sport"><br><br></li>
+        <li><label for="pname">Parents/Guardian Name: </label>
+        <input type="text" id="pname" placeholder="Enter parent or guardian name.." name="pname"><br><br></li>
+        <li><label for="contact">Contact Number: </label>
+        <input type="text" id="contact" placeholder="Example: +123456789" name="contact"><br><br></li>
+        </ul>
+    </fieldset>
+    <fieldset>
+        <legend>Medical History of Athlete</legend>
+        <ul>
+            <li><label for="yes">History of Concussions:</label>
+            <input type="radio" id="yes" name="concussion">Yes
+            <input type="radio" id="no" name="concussion">No<br></li>
+            <li>
+                <label for="psname">Previous Surgeries:</label>
+                <input type="text" id="psname" name="psname" placeholder="Enter previous surgeries"><br></br></li>
+                <li>
+                    <label for="yes">Any body fractures:</label>
+                    <input type="radio" id="yes" name="concussion">Yes
+                    <input type="radio" id="no" name="concussion">N0<br><br></li>
+                    <li>
+                        <label for="asthma">Asthma:</label>
+                        <input type="radio" id="yes" name="asthma">Yes
+                        <input type="radio" id="no" name="asthma">No<br><br></li>
+        </ul>
+        </fieldset>
+        <fieldset>
+            <Legend>Date/Time</Legend>
+            <ul>
+                <li><label for="DOB">Date of Birth:</label>
+                <input type="date" id="DOB" name="DOB"><br><br></li>
+                <li><label for="t1">Time:</label>
+                <input type="time" id="t1" name="t1"><br><br></li>
+                <li><label for="datetime">Date and Time:</label>
+                <input type="datetime-local" id="datetime" name="datetime"><br><br></li>
+            </ul>
+        </fieldset>
+        <fieldset>
+            <legend>Textarea</legend>
+                <ul>
+                    <li>
+
+                <label for="summary"><p><Summary of your last operations:</p></label>
+                <textarea id="summary" name="summary" rows="4" cols="50" placeholder="Enter summary of your last operations..."></textarea><br><br></li>
+                </ul>
+        </fieldset>
+        <fieldset>
+            <legend><Upload your document</legend>
+                <ul>
+                    <li><label for="file">Upload your document:</label>
+                    <input type="file" id="file" name="file" accept=".pdf" required><br><br></li>
+                </ul>
+            </fieldset> 
+            <fieldset>
+                <legend>Terms and conditions</legend>
+                <ul>
+                    <li>
+
+        <fieldset>
+            <legend>Select</legend>
+            <label for="states">Select your state:</label>
+                    <select name="state" id="states" required>
+                        <option value="Gujrat">Gujrat</option>
+                        <option value="rajasthan">Rajasthan</option>
+                        <option value="punjab">Punjab</option>
+                        <option value="kerela">Kerela</option>
+                    </select>
+                    <label for="email">Email:</label>
+                    <input type="email" id="email" name="email" placeholder="Enter your email"><br><br>
+                    <label for="range">Select a value:</label>
+                    <input type="range" id="range" name="range" min="0" max="100"><br><br>
+                    
+        </fieldset>
+        <button type="submit" id="submit">Submit</button>
+        <button type="reset" id="reset">Reset</button>
+
+    </form>
+</body>
+</html>

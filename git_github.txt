@@ -1,0 +1,9 @@
+what is git and why do we need version control
+Git is a distributed version control system that allows developers to track changes in their codebase over time. It enables multiple developers to collaborate on a project by providing a way to manage and merge changes made by different contributors.
+Version control is essential for software development because it helps teams manage changes to their codebase, track the history of changes, and collaborate effectively. It allows developers to revert to previous versions of their code if something goes wrong, compare changes between different versions, and work on new features or bug fixes without affecting the main codebase until they are ready to be merged. Overall, version control systems like Git are crucial for maintaining the integrity and organization of a software project.   
+features:
+remote repository storage
+team collaboration 
+pull/push requests
+code review
+CI/CD integration(github actions)
