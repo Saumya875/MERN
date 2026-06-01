@@ -533,7 +533,11 @@ header {
       height: 32px;
       background-color: #0d1326;
       border-radius: 50%;
-    }
+      -webkit-border-radius: 50%;
+      -moz-border-radius: 50%;
+      -ms-border-radius: 50%;
+      -o-border-radius: 50%;
+}
 
     /* Card Details Text */
     .card-info {
@@ -556,5 +560,122 @@ header {
       font-weight: 700;
     }
 
-    /* --- RESPONSIVE MEDIA QUERIES --- */
-   
+/* Typography & Box Resets */
+* {
+  box-sizing: border-box;
+  margin: 0;
+  padding: 0;
+  font-family: -apple-system, BlinkMacSystemFont, "Segoe UI", Roboto, Helvetica, Arial, sans-serif;
+}
+
+body {
+  background-color: #fcfcfc;
+  padding: 20px;
+}
+
+/* Main Container */
+.spotlight-container {
+  max-width: 1200px;
+  margin: 0 auto;
+}
+
+.spotlight-title {
+  font-size: 24px;
+  font-weight: 700;
+  color: #111;
+  margin-bottom: 20px;
+}
+
+/* Flexible Layout Wrapper */
+.cards-wrapper {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 20px;
+}
+
+/* Individual Card Styling */
+.spotlight-card {
+  flex: 1 1 300px; /* Expands evenly, shrinks down, wraps at 300px width */
+  max-width: 400px; /* Prevents cards from blowing up too large on ultra-wide screens */
+  display: flex;
+  flex-direction: column;
+}
+
+/* Image/Banner Container */
+.image-container {
+  position: relative;
+  height: 280px;
+  border-radius: 20px;
+  background-size: cover;
+  background-position: center;
+  background-repeat: no-repeat;
+}
+
+/* Floating Badges inside Image */
+.ad-badge {
+  position: absolute;
+  top: 15px;
+  right: 15px;
+  background-color: rgba(0, 0, 0, 0.3);
+  color: rgba(255, 255, 255, 0.8);
+  font-size: 11px;
+  font-weight: bold;
+  padding: 3px 8px;
+  border-radius: 4px;
+  letter-spacing: 0.5px;
+}
+
+.brand-logo {
+  position: absolute;
+  top: 15px;
+  left: 15px;
+}
+
+/* Custom Brand Logo Variations */
+.logo-text {
+  color: #333;
+  font-weight: 800;
+  font-size: 16px;
+  line-height: 1;
+}
+.logo-text small {
+  display: block;
+  font-size: 10px;
+  font-weight: 400;
+  letter-spacing: 1px;
+}
+
+.campus-logo {
+  background-color: #d32f2f;
+  color: white;
+  font-size: 11px;
+  font-weight: 900;
+  padding: 4px 8px;
+  border-radius: 2px;
+  letter-spacing: 0.5px;
+}
+
+.adidas-logo {
+  width: 35px;
+  height: 35px;
+}
+
+/* Bottom Card Details */
+.discount-tag {
+  background-color: #ffd84d; /* Matches the vibrant yellow in the screenshot */
+  color: #000;
+  font-size: 20px;
+  font-weight: 800;
+  text-align: center;
+  padding: 12px 0;
+  border-radius: 16px;
+  margin-top: 12px;
+}
+
+.card-caption {
+  font-size: 18px;
+  color: #222;
+  text-align: center;
+  margin-top: 8px;
+  font-weight: 500;
+}
