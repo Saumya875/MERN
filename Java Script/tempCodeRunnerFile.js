@@ -1,0 +1,1 @@
+console.log('Value of X 2 is ${x}');

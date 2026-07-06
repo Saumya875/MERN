@@ -1,0 +1,80 @@
+<!DOCTYPE html>
+<html>
+<head>
+<style>
+body{
+    display:flex;
+    justify-content:center;
+    align-items:center;
+    height:100vh;
+    background:#ddd;
+}
+
+.traffic-light{
+    width:120px;
+    background:black;
+    padding:15px;
+    border-radius:10px;
+}
+
+.light{
+    width:80px;
+    height:80px;
+    border-radius:50%;
+    margin:10px auto;
+    background:#333;
+}
+
+.red{
+    animation:redLight 2s infinite;
+}
+
+.yellow{
+    animation:yellowLight 2s infinite;
+}
+
+.green{
+    animation:greenLight 2s infinite;
+}
+
+@keyframes redLight{
+    0%,33.33%{
+        background:red;
+    }
+    33.34%,100%{
+        background:#330000;
+    }
+}
+
+@keyframes yellowLight{
+    0%,33.33%{
+        background:#333;
+    }
+    33.34%,66.66%{
+        background:yellow;
+    }
+    66.67%,100%{
+        background:#333;
+    }
+}
+
+@keyframes greenLight{
+    0%,66.66%{
+        background:#333;
+    }
+    66.67%,100%{
+        background:green;
+    }
+}
+</style>
+</head>
+<body>
+
+<div class="traffic-light">
+    <div class="light red"></div>
+    <div class="light yellow"></div>
+    <div class="light green"></div>
+</div>
+
+</body>
+</html>
